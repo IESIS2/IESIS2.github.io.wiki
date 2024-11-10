@@ -1,4 +1,3 @@
-# P5boxlib
 # Motivation
 I was looking for a simpler way to ....
 # Concept
